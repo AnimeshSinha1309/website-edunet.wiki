@@ -1,1 +1,1 @@
-Edunet Students Organization - Software development and technological contributions.
+Edunet Web Development: Providing a network for Students, Teachers and Developers.
